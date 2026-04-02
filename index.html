@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Agency | Viewfinder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@300;400&family=Outfit:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="viewfinder">
+        <div class="vf-row">
+            <a href="#hero" class="logo vf-link">the agency.</a>
+            <div class="ui-text vf-link" id="status" aria-live="polite">001 /// HERO</div>
+        </div>
+        <div class="vf-row">
+            <a href="#grid" class="ui-text vf-link">index</a>
+            <a href="#contact" class="ui-text vf-link">inquiry</a>
+        </div>
+    </div>
+
+    <section id="hero">
+        <h1 class="hero-title reveal">we design <br>things <br>people <br>remember.</h1>
+        <div class="hero-sub reveal">
+            <p>Sometimes they even convert.</p>
+        </div>
+    </section>
+
+    <div class="ticker-wrap ticker-tilt-neg" role="presentation">
+        <div class="ticker-move">
+            <span class="ticker-item">Mobile Supremacy //</span>
+            <span class="ticker-item">No Templates //</span>
+            <span class="ticker-item">High Taste //</span>
+            <span class="ticker-item">Controlled Chaos //</span>
+            <span class="ticker-item">Mobile Supremacy //</span>
+            <span class="ticker-item">No Templates //</span>
+            <span class="ticker-item">High Taste //</span>
+            <span class="ticker-item">Controlled Chaos //</span>
+        </div>
+    </div>
+
+    <section id="tickets">
+        <div class="ui-text tickets-label">Selected Obsessions</div>
+        <div class="horizontal-scroll" id="ticket-scroll">
+            <div class="ticket-card">
+                <span class="ui-text">01 // Motion</span>
+                <h2 class="ticket-headline">We build <br>things that <br>behave.</h2>
+            </div>
+            <div class="ticket-card">
+                <span class="ui-text">02 // Utility</span>
+                <h2 class="ticket-headline">Looks good. <br>Works <br>better.</h2>
+            </div>
+            <div class="ticket-card">
+                <span class="ui-text">03 // Voice</span>
+                <h2 class="ticket-headline">Not everything <br>needs to be <br>loud.</h2>
+            </div>
+        </div>
+    </section>
+
+    <section id="zig">
+        <div class="ghost" data-ghost="zig">design</div>
+        <div class="zig-item reveal">
+            <div class="zig-image" style="background: var(--pink)"></div>
+            <div class="zig-content">
+                <h3 class="zig-title">intentional <br>aesthetics.</h3>
+                <p class="zig-copy">Every pixel is a choice.</p>
+            </div>
+        </div>
+
+        <div class="ticker-wrap ticker-tilt-pos ticker-yellow" role="presentation">
+            <div class="ticker-move ticker-move-reverse">
+                <span class="ticker-item">System Check: Optimal //</span>
+                <span class="ticker-item">Aesthetic Calibration //</span>
+                <span class="ticker-item">Rendering Vibe //</span>
+                <span class="ticker-item">System Check: Optimal //</span>
+                <span class="ticker-item">Aesthetic Calibration //</span>
+                <span class="ticker-item">Rendering Vibe //</span>
+                <span class="ticker-item">System Check: Optimal //</span>
+                <span class="ticker-item">Aesthetic Calibration //</span>
+            </div>
+        </div>
+
+        <div class="zig-item reveal">
+            <div class="zig-image" style="background: var(--blue)"></div>
+            <div class="zig-content">
+                <h3 class="zig-title">digital <br>gravity.</h3>
+                <p class="zig-copy">Interfaces with weight.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="grid">
+        <div class="mobile-grid">
+            <div class="grid-card g1 reveal"><h3 class="grid-headline">identity</h3></div>
+            <div class="grid-card g2 reveal"><h3 class="grid-headline">code</h3></div>
+            <div class="grid-card g3 reveal"><h3 class="grid-headline">strategy</h3></div>
+            <div class="grid-card g4 reveal"><h3 class="grid-headline">grit</h3></div>
+            <div class="grid-card g5 reveal"><h3 class="grid-headline">vibe</h3></div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <div class="gallery-strip">
+            <div class="gallery-img" style="background-image: linear-gradient(transparent, rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&q=80&w=900')">
+                <h2 class="gallery-title">monolith // 01</h2>
+            </div>
+            <div class="gallery-img" style="background-image: linear-gradient(transparent, rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1515462277126-2dd0c162007a?auto=format&fit=crop&q=80&w=900')">
+                <h2 class="gallery-title">void // 02</h2>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <svg class="squiggle-divider" viewBox="0 0 1440 100" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,50 C150,100 350,0 500,50 C650,100 850,0 1000,50 C1150,100 1350,0 1440,50 L1440,100 L0,100 Z"></path>
+        </svg>
+
+        <div class="ghost" data-ghost="about">agency</div>
+
+        <div class="portrait-frame reveal">
+            <div class="inner-photo"></div>
+        </div>
+        <h2 class="about-title reveal">A small but highly capable <br>studio.</h2>
+        <p class="about-lede reveal">Somewhere between design and engineering.</p>
+    </section>
+
+    <div class="ticker-wrap ticker-tilt-neg ticker-pink" role="presentation">
+        <div class="ticker-move">
+            <span class="ticker-item">Built to behave //</span>
+            <span class="ticker-item">Built to behave //</span>
+            <span class="ticker-item">Built to behave //</span>
+            <span class="ticker-item">Built to behave //</span>
+            <span class="ticker-item">Built to behave //</span>
+            <span class="ticker-item">Built to behave //</span>
+            <span class="ticker-item">Built to behave //</span>
+            <span class="ticker-item">Built to behave //</span>
+        </div>
+    </div>
+
+    <section id="contact">
+        <h2 class="contact-title reveal">say <br>something <br>interesting.</h2>
+        <form class="reveal contact-form">
+            <input type="text" name="name" autocomplete="name" placeholder="WHO ARE YOU?">
+            <input type="email" name="email" autocomplete="email" placeholder="EMAIL ADDRESS">
+            <textarea rows="4" name="project" placeholder="THE PROJECT"></textarea>
+            <button type="button">SEND INQUIRY</button>
+        </form>
+    </section>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
